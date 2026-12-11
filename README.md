@@ -202,7 +202,7 @@ python -m http.server 8000 --directory frontend
 
 <div align="center">
 
-**http://localhost:8000/**
+**https://webdeveloper-sonai.github.io/Shiv-Durga-Hotel-Restaurant/**
 
 </div>
 
